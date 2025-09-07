@@ -1,13 +1,11 @@
 import React from 'react'
-import { Button } from '@/components/ui/button'
-const page = () => {
+
+const page = async() => {
   return (
-    <div className='font-bold text-3xl text-center'>
-      <Button variant='destructive'>
-        click
-      </Button>
-      </div>
-  )
+    <div>
+      <h1>Curious Page</h1>
+    </div>
+  );
 }
 
 export default page
